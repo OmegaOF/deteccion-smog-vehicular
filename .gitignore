@@ -1,0 +1,35 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Modelos entrenados
+*.h5
+*.keras
+models/
+weights/
+
+# Datasets grandes
+data/
+dataset/
+datasets/
+frames/
+smog_data/
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
